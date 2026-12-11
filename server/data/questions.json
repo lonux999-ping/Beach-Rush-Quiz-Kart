@@ -1,0 +1,522 @@
+[
+  {
+    "id": "q001",
+    "question": "Hewan apa yang memiliki tiga jantung?",
+    "options": ["Hiu", "Lumba-lumba", "Gurita", "Kuda laut"],
+    "answerIndex": 2,
+    "category": "hewan",
+    "funFact": "Gurita punya 3 jantung dan darahnya berwarna biru!"
+  },
+  {
+    "id": "q002",
+    "question": "Hewan darat tercepat di dunia adalah?",
+    "options": ["Kuda", "Cheetah", "Antelop", "Singa"],
+    "answerIndex": 1,
+    "category": "hewan",
+    "funFact": "Cheetah bisa berlari hingga 110 km/jam dalam jarak pendek."
+  },
+  {
+    "id": "q003",
+    "question": "Mamalia terbesar di Bumi adalah?",
+    "options": ["Gajah Afrika", "Paus sperma", "Hiu paus", "Paus biru"],
+    "answerIndex": 3,
+    "category": "hewan",
+    "funFact": "Jantung paus biru seukuran mobil kecil!"
+  },
+  {
+    "id": "q004",
+    "question": "Hewan yang bisa tidur sambil berdiri?",
+    "options": ["Kuda", "Kucing", "Beruang", "Penguin"],
+    "answerIndex": 0,
+    "category": "hewan",
+    "funFact": "Kuda bisa tidur berdiri, tapi tidur lelapnya tetap berbaring."
+  },
+  {
+    "id": "q005",
+    "question": "Berapa jumlah kaki laba-laba?",
+    "options": ["6", "8", "10", "4"],
+    "answerIndex": 1,
+    "category": "hewan",
+    "funFact": "Laba-laba punya 8 kaki, serangga 6 kaki."
+  },
+  {
+    "id": "q006",
+    "question": "Burung yang tidak bisa terbang adalah?",
+    "options": ["Elang", "Merpati", "Penguin", "Kakatua"],
+    "answerIndex": 2,
+    "category": "hewan",
+    "funFact": "Penguin justru jago berenang, bahkan ada yang menyelam 500 m."
+  },
+  {
+    "id": "q007",
+    "question": "Hewan yang bisa menumbuhkan ekornya lagi?",
+    "options": ["Kucing", "Anjing", "Kura-kura", "Cicak"],
+    "answerIndex": 3,
+    "category": "hewan",
+    "funFact": "Cicak melepas ekornya saat terancam, lalu menumbuhkannya lagi."
+  },
+  {
+    "id": "q008",
+    "question": "Hewan berkantung khas Australia?",
+    "options": ["Kanguru", "Zebra", "Panda", "Llama"],
+    "answerIndex": 0,
+    "category": "hewan",
+    "funFact": "Bayi kanguru tinggal di kantung induk hingga beberapa bulan."
+  },
+  {
+    "id": "q009",
+    "question": "Makanan utama panda raksasa?",
+    "options": ["Ikan", "Bambu", "Daging", "Rumput laut"],
+    "answerIndex": 1,
+    "category": "hewan",
+    "funFact": "Panda makan bambu hampir sepanjang hari, sampai 15 kg per hari."
+  },
+  {
+    "id": "q010",
+    "question": "Hewan ini bernapas dengan insang?",
+    "options": ["Paus", "Kucing", "Ikan", "Burung"],
+    "answerIndex": 2,
+    "category": "hewan",
+    "funFact": "Paus bukan ikan: ia mamalia dan bernapas dengan paru-paru."
+  },
+  {
+    "id": "q011",
+    "question": "Berapa hari telur ayam biasanya menetas?",
+    "options": ["7 hari", "40 hari", "60 hari", "21 hari"],
+    "answerIndex": 3,
+    "category": "hewan",
+    "funFact": "Telur ayam menetas sekitar 21 hari sejak dierami."
+  },
+  {
+    "id": "q012",
+    "question": "Hewan yang paling dekat kerabatnya dengan manusia?",
+    "options": ["Simpanse", "Kucing", "Ikan", "Kuda"],
+    "answerIndex": 0,
+    "category": "hewan",
+    "funFact": "DNA simpanse mirip manusia sekitar 98-99%."
+  },
+  {
+    "id": "q013",
+    "question": "Zat yang paling banyak di atmosfer Bumi?",
+    "options": ["Oksigen", "Nitrogen", "Karbon dioksida", "Hidrogen"],
+    "answerIndex": 1,
+    "category": "sains",
+    "funFact": "Sekitar 78% atmosfer Bumi adalah nitrogen."
+  },
+  {
+    "id": "q014",
+    "question": "Air mendidih pada suhu berapa di permukaan laut?",
+    "options": ["90 derajat C", "80 derajat C", "100 derajat C", "120 derajat C"],
+    "answerIndex": 2,
+    "category": "sains",
+    "funFact": "Di puncak gunung, air mendidih di bawah 100 derajat C karena tekanan lebih rendah."
+  },
+  {
+    "id": "q015",
+    "question": "Lambang kimia untuk emas adalah?",
+    "options": ["Ag", "Fe", "Cu", "Au"],
+    "answerIndex": 3,
+    "category": "sains",
+    "funFact": "Au berasal dari kata Latin 'aurum'."
+  },
+  {
+    "id": "q016",
+    "question": "Campuran cat warna biru dan kuning menghasilkan?",
+    "options": ["Hijau", "Ungu", "Oranye", "Merah"],
+    "answerIndex": 0,
+    "category": "sains",
+    "funFact": "Biru + kuning = hijau, biru + merah = ungu."
+  },
+  {
+    "id": "q017",
+    "question": "Rumus kimia air adalah?",
+    "options": ["CO2", "H2O", "O2", "NaCl"],
+    "answerIndex": 1,
+    "category": "sains",
+    "funFact": "Air = 2 atom hidrogen + 1 atom oksigen."
+  },
+  {
+    "id": "q018",
+    "question": "Gaya yang menarik benda ke Bumi?",
+    "options": ["Magnet", "Gesekan", "Gravitasi", "Dorong"],
+    "answerIndex": 2,
+    "category": "sains",
+    "funFact": "Gravitasi Bulan juga penyebab pasang-surut laut."
+  },
+  {
+    "id": "q019",
+    "question": "Bagian tumbuhan utama tempat fotosintesis?",
+    "options": ["Akar", "Bunga", "Batang", "Daun"],
+    "answerIndex": 3,
+    "category": "sains",
+    "funFact": "Fotosintesis mengubah cahaya, air, dan CO2 menjadi gula + oksigen."
+  },
+  {
+    "id": "q020",
+    "question": "Zat hijau daun yang menyerap cahaya?",
+    "options": ["Klorofil", "Hemoglobin", "Karoten", "Melanin"],
+    "answerIndex": 0,
+    "category": "sains",
+    "funFact": "Klorofil memantulkan warna hijau, karena itu daun terlihat hijau."
+  },
+  {
+    "id": "q021",
+    "question": "Logam yang cair pada suhu ruangan?",
+    "options": ["Besi", "Merkurium", "Emas", "Aluminium"],
+    "answerIndex": 1,
+    "category": "sains",
+    "funFact": "Merkurium dipakai di termometer lama, kini diganti karena beracun."
+  },
+  {
+    "id": "q022",
+    "question": "Satuan gaya dalam SI adalah?",
+    "options": ["Joule", "Watt", "Newton", "Pascal"],
+    "answerIndex": 2,
+    "category": "sains",
+    "funFact": "1 Newton = 1 kg x m/s2."
+  },
+  {
+    "id": "q023",
+    "question": "Gas yang dibutuhkan manusia untuk bernapas?",
+    "options": ["Nitrogen", "Helium", "Metana", "Oksigen"],
+    "answerIndex": 3,
+    "category": "sains",
+    "funFact": "Tubuh memakai oksigen untuk membakar gula menjadi energi."
+  },
+  {
+    "id": "q024",
+    "question": "Planet terbesar di Tata Surya?",
+    "options": ["Jupiter", "Saturnus", "Neptunus", "Bumi"],
+    "answerIndex": 0,
+    "category": "antariksa",
+    "funFact": "Jupiter sangat besar: lebih dari 1.300 Bumi bisa masuk ke dalamnya."
+  },
+  {
+    "id": "q025",
+    "question": "Planet yang paling dekat dengan Matahari?",
+    "options": ["Venus", "Merkurius", "Bumi", "Mars"],
+    "answerIndex": 1,
+    "category": "antariksa",
+    "funFact": "Merkurius mengelilingi Matahari hanya dalam 88 hari."
+  },
+  {
+    "id": "q026",
+    "question": "Benda langit yang mengelilingi planet disebut?",
+    "options": ["Komet", "Meteor", "Satelit", "Asteroid"],
+    "answerIndex": 2,
+    "category": "antariksa",
+    "funFact": "Bulan adalah satelit alami Bumi."
+  },
+  {
+    "id": "q027",
+    "question": "Planet yang paling dikenal karena cincinnya?",
+    "options": ["Mars", "Venus", "Merkurius", "Saturnus"],
+    "answerIndex": 3,
+    "category": "antariksa",
+    "funFact": "Cincin Saturnus terbuat dari miliaran bongkahan es dan debu."
+  },
+  {
+    "id": "q028",
+    "question": "Bintang yang paling dekat dengan Bumi?",
+    "options": ["Matahari", "Sirius", "Alpha Centauri", "Polaris"],
+    "answerIndex": 0,
+    "category": "antariksa",
+    "funFact": "Matahari adalah bintang terdekat, sekitar 150 juta km dari Bumi."
+  },
+  {
+    "id": "q029",
+    "question": "Manusia pertama yang mendarat di Bulan?",
+    "options": ["Yuri Gagarin", "Neil Armstrong", "Buzz Aldrin", "Michael Collins"],
+    "answerIndex": 1,
+    "category": "antariksa",
+    "funFact": "Armstrong menginjak Bulan pada 20 Juli 1969."
+  },
+  {
+    "id": "q030",
+    "question": "Warna planet Mars saat dilihat dari Bumi?",
+    "options": ["Biru", "Hijau", "Merah", "Kuning"],
+    "answerIndex": 2,
+    "category": "antariksa",
+    "funFact": "Mars merah karena tanahnya kaya akan oksida besi (karat)."
+  },
+  {
+    "id": "q031",
+    "question": "Nama galaksi tempat Bumi berada?",
+    "options": ["Andromeda", "Sombrero", "Triangulum", "Bima Sakti"],
+    "answerIndex": 3,
+    "category": "antariksa",
+    "funFact": "Bima Sakti berisi ratusan miliar bintang."
+  },
+  {
+    "id": "q032",
+    "question": "Di pulau mana Gunung Bromo berada?",
+    "options": ["Jawa", "Sumatera", "Bali", "Sulawesi"],
+    "answerIndex": 0,
+    "category": "geografi",
+    "funFact": "Bromo ada di Taman Nasional Bromo Tengger Semeru, Jawa Timur."
+  },
+  {
+    "id": "q033",
+    "question": "Samudra terluas di dunia?",
+    "options": ["Atlantik", "Pasifik", "Hindia", "Arktik"],
+    "answerIndex": 1,
+    "category": "geografi",
+    "funFact": "Pasifik lebih luas dari seluruh daratan Bumi digabung."
+  },
+  {
+    "id": "q034",
+    "question": "Benua terluas di dunia?",
+    "options": ["Afrika", "Amerika Utara", "Asia", "Eropa"],
+    "answerIndex": 2,
+    "category": "geografi",
+    "funFact": "Asia menampung lebih dari separuh penduduk dunia."
+  },
+  {
+    "id": "q035",
+    "question": "Negara dengan penduduk terbanyak saat ini?",
+    "options": ["Tiongkok", "Amerika Serikat", "Indonesia", "India"],
+    "answerIndex": 3,
+    "category": "geografi",
+    "funFact": "India menyalip Tiongkok sekitar tahun 2023."
+  },
+  {
+    "id": "q036",
+    "question": "Gunung tertinggi di dunia?",
+    "options": ["Everest", "K2", "Kilimanjaro", "Mont Blanc"],
+    "answerIndex": 0,
+    "category": "geografi",
+    "funFact": "Everest tingginya sekitar 8.849 meter."
+  },
+  {
+    "id": "q037",
+    "question": "Sungai yang mengalir di Mesir adalah?",
+    "options": ["Amazon", "Nil", "Yangtze", "Mississippi"],
+    "answerIndex": 1,
+    "category": "geografi",
+    "funFact": "Nil adalah salah satu sungai terpanjang di dunia."
+  },
+  {
+    "id": "q038",
+    "question": "Candi Borobudur berada di pulau?",
+    "options": ["Sumatera", "Bali", "Jawa", "Kalimantan"],
+    "answerIndex": 2,
+    "category": "geografi",
+    "funFact": "Borobudur adalah candi Buddha terbesar di dunia."
+  },
+  {
+    "id": "q039",
+    "question": "Gurun panas terbesar di dunia?",
+    "options": ["Gobi", "Kalahari", "Atacama", "Sahara"],
+    "answerIndex": 3,
+    "category": "geografi",
+    "funFact": "Sahara hampir sebesar Amerika Serikat."
+  },
+  {
+    "id": "q040",
+    "question": "Vatikan berada di dalam kota?",
+    "options": ["Roma", "Paris", "Madrid", "Athena"],
+    "answerIndex": 0,
+    "category": "geografi",
+    "funFact": "Vatikan adalah negara terkecil di dunia."
+  },
+  {
+    "id": "q041",
+    "question": "Samudra di selatan Bali?",
+    "options": ["Pasifik", "Hindia", "Atlantik", "Arktik"],
+    "answerIndex": 1,
+    "category": "geografi",
+    "funFact": "Dari Bali ke selatan terbentang Samudra Hindia."
+  },
+  {
+    "id": "q042",
+    "question": "Gunung yang meletus dahsyat pada 1883?",
+    "options": ["Merapi", "Tambora", "Krakatau", "Sinabung"],
+    "answerIndex": 2,
+    "category": "geografi",
+    "funFact": "Letusan Krakatau terdengar sampai Australia karena gelombang udaranya."
+  },
+  {
+    "id": "q043",
+    "question": "Proklamasi Kemerdekaan Indonesia terjadi tahun?",
+    "options": ["1949", "1928", "1908", "1945"],
+    "answerIndex": 3,
+    "category": "sejarah",
+    "funFact": "Diproklamasikan 17 Agustus 1945 oleh Soekarno-Hatta."
+  },
+  {
+    "id": "q044",
+    "question": "Presiden pertama Indonesia?",
+    "options": ["Soekarno", "Soeharto", "B.J. Habibie", "Mohammad Hatta"],
+    "answerIndex": 0,
+    "category": "sejarah",
+    "funFact": "Hatta menjabat sebagai wakil presiden pertama."
+  },
+  {
+    "id": "q045",
+    "question": "Sumpah Pemuda dicetuskan tahun?",
+    "options": ["1945", "1928", "1908", "1918"],
+    "answerIndex": 1,
+    "category": "sejarah",
+    "funFact": "Sumpah Pemuda lahir 28 Oktober 1928."
+  },
+  {
+    "id": "q046",
+    "question": "Candi Borobudur dibangun oleh dinasti?",
+    "options": ["Majapahit", "Sriwijaya", "Syailendra", "Mataram Islam"],
+    "answerIndex": 2,
+    "category": "sejarah",
+    "funFact": "Dinasti Syailendra berkuasa di Jawa Tengah pada abad ke-8."
+  },
+  {
+    "id": "q047",
+    "question": "Kerajaan Hindu-Buddha besar di Jawa Timur?",
+    "options": ["Sriwijaya", "Tarumanagara", "Kutai", "Majapahit"],
+    "answerIndex": 3,
+    "category": "sejarah",
+    "funFact": "Majapahit mencapai puncak kejayaan pada era Hayam Wuruk."
+  },
+  {
+    "id": "q048",
+    "question": "Tembok Besar berada di negara?",
+    "options": ["Tiongkok", "Jepang", "Korea", "Mongolia"],
+    "answerIndex": 0,
+    "category": "sejarah",
+    "funFact": "Tembok Besar dibangun bertahap selama berabad-abad."
+  },
+  {
+    "id": "q049",
+    "question": "Kapal yang tenggelam pada tahun 1912?",
+    "options": ["Mayflower", "Titanic", "Santa Maria", "Endeavour"],
+    "answerIndex": 1,
+    "category": "sejarah",
+    "funFact": "Titanic tenggelam setelah menabrak gunung es di Atlantik."
+  },
+  {
+    "id": "q050",
+    "question": "Penemu lampu pijar komersial?",
+    "options": ["Nikola Tesla", "Alexander Bell", "Thomas Edison", "James Watt"],
+    "answerIndex": 2,
+    "category": "sejarah",
+    "funFact": "Edison menyempurnakan lampu pijar yang bisa dipakai lama."
+  },
+  {
+    "id": "q051",
+    "question": "Kepanjangan CPU?",
+    "options": ["Computer Personal Unit", "Central Program Utility", "Core Power Unit", "Central Processing Unit"],
+    "answerIndex": 3,
+    "category": "teknologi",
+    "funFact": "CPU adalah 'otak' yang memproses instruksi komputer."
+  },
+  {
+    "id": "q052",
+    "question": "Salah satu pendiri Microsoft?",
+    "options": ["Bill Gates", "Steve Jobs", "Mark Zuckerberg", "Elon Musk"],
+    "answerIndex": 0,
+    "category": "teknologi",
+    "funFact": "Microsoft didirikan Bill Gates dan Paul Allen pada 1975."
+  },
+  {
+    "id": "q053",
+    "question": "Kepanjangan HTML?",
+    "options": ["High Tech Modern Language", "HyperText Markup Language", "HyperText Machine Language", "Home Tool Markup Language"],
+    "answerIndex": 1,
+    "category": "teknologi",
+    "funFact": "HTML adalah bahasa dasar penyusun halaman web."
+  },
+  {
+    "id": "q054",
+    "question": "iPhone pertama dirilis tahun?",
+    "options": ["2010", "2005", "2007", "2012"],
+    "answerIndex": 2,
+    "category": "teknologi",
+    "funFact": "iPhone pertama diperkenalkan Steve Jobs pada Januari 2007."
+  },
+  {
+    "id": "q055",
+    "question": "Kepanjangan WWW?",
+    "options": ["World Web Wide", "Wide World Web", "Web World Wide", "World Wide Web"],
+    "answerIndex": 3,
+    "category": "teknologi",
+    "funFact": "WWW ditemukan Tim Berners-Lee pada 1989."
+  },
+  {
+    "id": "q056",
+    "question": "Perusahaan yang mengembangkan Android saat ini?",
+    "options": ["Google", "Apple", "Microsoft", "Nokia"],
+    "answerIndex": 0,
+    "category": "teknologi",
+    "funFact": "Android dibeli Google pada 2005 dari Android Inc."
+  },
+  {
+    "id": "q057",
+    "question": "Satuan data terkecil dalam komputer?",
+    "options": ["Byte", "Bit", "Kilobyte", "Megabyte"],
+    "answerIndex": 1,
+    "category": "teknologi",
+    "funFact": "1 byte terdiri dari 8 bit."
+  },
+  {
+    "id": "q058",
+    "question": "Organ yang memompa darah ke seluruh tubuh?",
+    "options": ["Paru-paru", "Ginjal", "Jantung", "Hati"],
+    "answerIndex": 2,
+    "category": "tubuh manusia",
+    "funFact": "Jantung berdetak sekitar 100.000 kali sehari."
+  },
+  {
+    "id": "q059",
+    "question": "Jumlah tulang tubuh manusia dewasa?",
+    "options": ["300", "150", "250", "206"],
+    "answerIndex": 3,
+    "category": "tubuh manusia",
+    "funFact": "Bayi lahir dengan sekitar 300 tulang, sebagian menyatu saat dewasa."
+  },
+  {
+    "id": "q060",
+    "question": "Organ pernapasan utama manusia?",
+    "options": ["Paru-paru", "Jantung", "Hati", "Lambung"],
+    "answerIndex": 0,
+    "category": "tubuh manusia",
+    "funFact": "Paru-paru menukar oksigen dengan karbon dioksida."
+  },
+  {
+    "id": "q061",
+    "question": "Bagian tubuh yang mengendalikan pikiran?",
+    "options": ["Jantung", "Otak", "Hati", "Paru-paru"],
+    "answerIndex": 1,
+    "category": "tubuh manusia",
+    "funFact": "Otak punya sekitar 86 miliar neuron."
+  },
+  {
+    "id": "q062",
+    "question": "Darah berwarna merah karena zat?",
+    "options": ["Klorofil", "Melanin", "Hemoglobin", "Air"],
+    "answerIndex": 2,
+    "category": "tubuh manusia",
+    "funFact": "Hemoglobin di sel darah merah mengikat oksigen."
+  },
+  {
+    "id": "q063",
+    "question": "Jumlah gigi susu anak-anak?",
+    "options": ["32", "24", "16", "20"],
+    "answerIndex": 3,
+    "category": "tubuh manusia",
+    "funFact": "Gigi susu 20 buah, nanti digantikan 32 gigi permanen."
+  },
+  {
+    "id": "q064",
+    "question": "Indera yang dirangsang oleh cahaya?",
+    "options": ["Penglihatan", "Pendengaran", "Penciuman", "Perasa"],
+    "answerIndex": 0,
+    "category": "tubuh manusia",
+    "funFact": "Mata mengubah cahaya menjadi sinyal listrik untuk otak."
+  },
+  {
+    "id": "q065",
+    "question": "Lama kehamilan manusia umumnya?",
+    "options": ["6 bulan", "9 bulan", "12 bulan", "3 bulan"],
+    "answerIndex": 1,
+    "category": "tubuh manusia",
+    "funFact": "Dihitung dari haid terakhir, biasanya 40 minggu."
+  }
+]
