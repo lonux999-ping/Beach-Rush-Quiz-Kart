@@ -3,7 +3,7 @@
 import * as THREE from 'three';
 import { CONFIG } from '../config.js';
 import { mulberry32 } from '../core/MathUtils.js';
-import questions from '../../../server/data/questions.json';
+import questions from '../data/questions.json';
 
 const QUIZ = CONFIG.QUIZ;
 const UP = new THREE.Vector3(0, 1, 0);

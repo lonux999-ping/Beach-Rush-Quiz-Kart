@@ -35,7 +35,6 @@ function openMenu() {
 
 function openSelect() {
   select = new VehicleSelect({ onStart: (vehicleType) => startSinglePlayer(vehicleType) });
-  window.__select = select;
 }
 
 function startSinglePlayer(vehicleType) {
@@ -63,8 +62,7 @@ function startSinglePlayer(vehicleType) {
         },
       });
       game.start();
-      window.__game = game;
-      showLoading(false);
+        showLoading(false);
     } catch (error) {
       showError(error);
     }
@@ -78,31 +76,38 @@ function startMultiplayerRace(context) {
   }
   showLoading(true);
 
-  setTimeout(() => {
-    try {
-      game = new Game(
-        container,
-        input,
-        context.vehicleType,
-        {
-          onExit: () => {
-            const network = context.network;
-            game.dispose();
-            game = null;
-            input.down.clear();
-            network.disconnect();
-            openMenu();
-          },
+  const leaveSession = () => {
+    if (context.session?.leave) context.session.leave();
+    else context.session?.disconnect?.();
+  };
+
+  try {
+    game = new Game(
+      container,
+      input,
+      context.vehicleType,
+      {
+        onExit: () => {
+          const network = context.network;
+          game.dispose();
+          game = null;
+          input.down.clear();
+          leaveSession();
+          network?.disconnect?.();
+          openMenu();
         },
-        context
-      );
-      game.start();
-      window.__game = game;
-      showLoading(false);
-    } catch (error) {
-      showError(error);
-    }
-  }, 60);
+      },
+      context
+    );
+    context.beginRace?.();
+    game.start();
+    showLoading(false);
+  } catch (error) {
+    game = null;
+    leaveSession();
+    context.network?.disconnect?.();
+    showError(error);
+  }
 }
 
 openMenu();

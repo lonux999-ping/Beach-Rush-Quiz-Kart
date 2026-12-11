@@ -124,7 +124,7 @@ export const CONFIG = {
   // --- Multiplayer ---
   MULTIPLAYER: {
     countdownSeconds: 5,
-    roomCodeLength: 4,
+    roomCodeLength: 6,
     maxNameLength: 16,
     inputRateLimitHz: 45,
     interpolationDelayMs: 120,

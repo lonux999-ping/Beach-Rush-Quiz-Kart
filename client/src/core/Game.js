@@ -310,6 +310,15 @@ export class Game {
       this.hud.showFunFact(`🏁 Finis! Posisi ${payload.place} - menunggu hasil...`);
     });
     bind('race:results', (payload) => this.#onRaceResults(payload));
+    bind('disconnect', () => this.#onConnectionLost());
+  }
+
+  #onConnectionLost() {
+    if (this._connectionLost) return;
+    this._connectionLost = true;
+    this.quizPanel.hide();
+    this.hud.showFunFact('Koneksi terputus. Kembali ke menu...');
+    setTimeout(() => this.callbacks.onExit?.(), 2000);
   }
 
   start() {

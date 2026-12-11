@@ -1,5 +1,11 @@
 # 📈 Progress – Beach Rush Quiz Kart
 
+> **Catatan arsitektur (Desember 2026):** server Express/Socket.io lama
+> dihapus. Multiplayer sekarang berjalan penuh di browser: host menjadi
+> otoritatif dan menghubungi teman via WebRTC (PeerJS untuk signaling) pada
+> jaringan WiFi yang sama. Aplikasi hasil build statis dan dapat di-deploy
+> ke GitHub Pages. Lihat `README.md` untuk cara pakai/deploy.
+
 > Sumber kebenaran: `README.md`. File ini di-update di akhir setiap fase.
 
 ## Status Fase
@@ -214,3 +220,20 @@ Tes yang bisa dilakukan:
 Semua fase README (0–6) selesai. Saran pengembangan lanjutan: tabrakan kendaraan penuh, reconnection/late join multiplayer, lobby setelah balapan, dan uji performa di laptop menengah.
 
 
+
+
+## Catatan multiplayer LAN (menggantikan Fase 5 server)
+
+- `client/src/multiplayer/lan.js`: membuat room/room code, host/guest, koneksi
+  WebRTC, dan pesan lobby/ready/start.
+- `client/src/multiplayer/gameLoop.js`: loop otoritatif 20 Hz di browser host;
+  menerima input dari host/guest, menghitung quiz/item, dan menyebarkan snapshot.
+- `client/src/multiplayer/quizService.js` / `itemService.js`: aturan otoritatif
+  yang dipindah dari server ke host (tanpa Node).
+- `client/src/ui/Lobby.js`: lobby LAN (buat room, gabung kode, siap, mulai).
+- `client/src/main.js`: memulai loop host setelah Game host terpasang, dan
+  memutus sesi saat keluar.
+
+Yang tetap sama: bank soal di `client/src/data/questions.json`, fisika/kendaraan,
+quiz singleplayer, dan tombol hasil. Yang dihapus: folder `server/`, Express,
+Socket.io, dan kode server authoritative.
