@@ -95,33 +95,6 @@ export class VehiclePhysics {
     this.boostRemaining = Math.max(this.boostRemaining, durationSeconds);
   }
 
-  // Sinkronisasi dari snapshot server (multiplayer) tanpa mereset spin-out.
-  syncFromServer({
-    quizRemaining = 0,
-    stunRemaining = 0,
-    boostRemaining = 0,
-    immunityRemaining = 0,
-    ghost = false,
-  }) {
-    this.boostRemaining = Math.max(0, boostRemaining);
-    this.immunityRemaining = Math.max(0, immunityRemaining);
-    this.ghost = ghost;
-
-    if (quizRemaining > 0.02) {
-      this.state = 'QUIZ_FROZEN';
-      this.quizRemaining = quizRemaining;
-    } else if (stunRemaining > 0.02) {
-      this.state = 'STUNNED';
-      this.stunRemaining = stunRemaining;
-    } else if (this.state === 'QUIZ_FROZEN' || this.state === 'STUNNED') {
-      this.state = 'DRIVING';
-      this.quizRemaining = 0;
-      this.stunRemaining = 0;
-      this.spinning = false;
-      this.spinAngle = 0;
-    }
-  }
-
   #updateTimers(dt) {
     if (this.immunityRemaining > 0) {
       this.immunityRemaining = Math.max(0, this.immunityRemaining - dt);

@@ -42,15 +42,12 @@ export class QuizBoxSystem {
     itemSystem,
     onPlayerQuiz = null,
     onPlayerResult = null,
-    remote = false,
   }) {
     this.scene = scene;
     this.track = track;
     this.itemSystem = itemSystem;
     this.onPlayerQuiz = onPlayerQuiz;
     this.onPlayerResult = onPlayerResult;
-    // Mode remote (multiplayer): hanya visual, pickup/quiz diurus server.
-    this.remote = remote;
 
     this.time = 0;
     this.rng = mulberry32(20240607);
@@ -200,8 +197,7 @@ export class QuizBoxSystem {
 
     for (const box of this.boxes) {
       if (!box.active) {
-        // Di mode remote, respawn dikendalikan server lewat applyBoxStates.
-        if (!this.remote && this.time >= box.respawnAt) {
+        if (this.time >= box.respawnAt) {
           box.active = true;
           box.mesh.visible = true;
           box.ring.visible = true;
@@ -214,8 +210,6 @@ export class QuizBoxSystem {
       box.ring.rotation.z += dt * 0.8;
       box.ring.position.y = box.mesh.position.y - 0.7;
     }
-
-    if (this.remote) return;
 
     if (canPickup) {
       for (const racer of racers) {
@@ -261,19 +255,6 @@ export class QuizBoxSystem {
         }
         this.answer(racer, choice);
       }
-    }
-  }
-
-  // Mode remote: server mengirim daftar box aktif (boolean per index).
-  applyBoxStates(states) {
-    if (!Array.isArray(states)) return;
-    for (let i = 0; i < this.boxes.length && i < states.length; i++) {
-      const box = this.boxes[i];
-      const active = Boolean(states[i]);
-      if (box.active === active) continue;
-      box.active = active;
-      box.mesh.visible = active;
-      box.ring.visible = active;
     }
   }
 

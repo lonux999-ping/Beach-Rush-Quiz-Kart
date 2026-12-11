@@ -45,7 +45,7 @@ export class Track {
     this.checkpoints = this.#buildCheckpoints();
     this.waypoints = this.#buildWaypoints();
     this.startGrid = this.#buildStartGrid();
-    // scene null = mode headless (dipakai otoritas host LAN).
+    // scene null = mode headless (tanpa visual).
     if (scene) {
       this.group = this.#buildVisuals();
       scene.add(this.group);

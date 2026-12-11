@@ -6,15 +6,12 @@ const ITEM = CONFIG.ITEM;
 const FORWARD = new THREE.Vector3(0, 0, -1);
 
 export class ItemSystem {
-  constructor({ scene, track, terrain, remote = false, onSound = null }) {
+  constructor({ scene, track, terrain, onSound = null }) {
     this.scene = scene;
     this.track = track;
     this.terrain = terrain;
-    // Mode remote (multiplayer): proyektil disinkronkan dari server.
-    this.remote = remote;
     this.onSound = onSound;
     this.projectiles = [];
-    this.remoteRockets = new Map();
     this.effects = [];
     this.flames = new Map();
     this._target = new THREE.Vector3();
@@ -289,87 +286,13 @@ export class ItemSystem {
   }
 
   update(dt, racers) {
-    if (!this.remote) this.#updateProjectiles(dt, racers);
+    this.#updateProjectiles(dt, racers);
     this.#updateEffects(dt);
     this.#updateFlames(racers);
   }
 
-  // Efek ledakan dari event server (multiplayer).
-  explodeAt(position) {
-    this.#spawnExplosion(position);
-  }
-
-  // Sinkronkan roket server: buat/update/hapus mesh sesuai daftar snapshot.
-  applyProjectiles(list) {
-    if (!Array.isArray(list)) return;
-    const seen = new Set();
-    for (const entry of list) {
-      seen.add(entry.id);
-      let rocket = this.remoteRockets.get(entry.id);
-      if (!rocket) {
-        rocket = this.#createRemoteRocket();
-        this.scene.add(rocket.group);
-        this.remoteRockets.set(entry.id, rocket);
-      }
-      rocket.group.position.set(entry.pos[0], entry.pos[1], entry.pos[2]);
-      rocket.group.rotation.y = entry.rot;
-      rocket.flame.scale.setScalar(0.85 + Math.random() * 0.4);
-    }
-
-    for (const [id, rocket] of this.remoteRockets) {
-      if (seen.has(id)) continue;
-      this.scene.remove(rocket.group);
-      rocket.group.traverse((object) => {
-        if (object.geometry) object.geometry.dispose();
-      });
-      for (const material of rocket.materials) material.dispose();
-      this.remoteRockets.delete(id);
-    }
-  }
-
-  #createRemoteRocket() {
-    const bodyMaterial = new THREE.MeshStandardMaterial({
-      color: 0xe8eef2,
-      metalness: 0.6,
-      roughness: 0.3,
-    });
-    const noseMaterial = new THREE.MeshStandardMaterial({ color: 0xff6b52, roughness: 0.5 });
-    const flameMaterial = new THREE.MeshBasicMaterial({
-      color: 0xffb347,
-      transparent: true,
-      opacity: 0.9,
-      blending: THREE.AdditiveBlending,
-      depthWrite: false,
-    });
-
-    const group = new THREE.Group();
-    const body = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 0.75, 8), bodyMaterial);
-    body.rotation.x = Math.PI / 2;
-    group.add(body);
-
-    const nose = new THREE.Mesh(new THREE.ConeGeometry(0.12, 0.3, 8), noseMaterial);
-    nose.rotation.x = -Math.PI / 2;
-    nose.position.z = -0.52;
-    group.add(nose);
-
-    const flame = new THREE.Mesh(new THREE.ConeGeometry(0.1, 0.55, 8), flameMaterial);
-    flame.rotation.x = Math.PI / 2;
-    flame.position.z = 0.62;
-    group.add(flame);
-
-    return { group, flame, materials: [bodyMaterial, noseMaterial, flameMaterial] };
-  }
-
   dispose() {
     for (let i = this.projectiles.length - 1; i >= 0; i--) this.#removeProjectile(i);
-    for (const rocket of this.remoteRockets.values()) {
-      this.scene.remove(rocket.group);
-      rocket.group.traverse((object) => {
-        if (object.geometry) object.geometry.dispose();
-      });
-      for (const material of rocket.materials) material.dispose();
-    }
-    this.remoteRockets.clear();
     for (const effect of this.effects) {
       this.scene.remove(effect.group);
       effect.geometry.dispose();

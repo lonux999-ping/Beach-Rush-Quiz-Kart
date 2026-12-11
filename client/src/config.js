@@ -13,8 +13,6 @@ export const CONFIG = {
   HIT_IMMUNITY_MS: 1500,
   QUIZBOX_RESPAWN_MS: 8000,
   MAX_PLAYERS: 8,
-  SERVER_TICK_HZ: 20,
-  INPUT_HZ: 30,
 
   // --- Render ---
   RENDER: {
@@ -119,17 +117,6 @@ export const CONFIG = {
   RACE: {
     countdownSeconds: 3,
     positionUpdateHz: 4,
-  },
-
-  // --- Multiplayer ---
-  MULTIPLAYER: {
-    countdownSeconds: 5,
-    roomCodeLength: 6,
-    maxNameLength: 16,
-    inputRateLimitHz: 45,
-    interpolationDelayMs: 120,
-    snapshotBufferSize: 12,
-    resultGraceSeconds: 20,
   },
 
   // --- Bot (singleplayer) ---

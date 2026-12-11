@@ -1,10 +1,9 @@
 # 📈 Progress – Beach Rush Quiz Kart
 
 > **Catatan arsitektur (Desember 2026):** server Express/Socket.io lama
-> dihapus. Multiplayer sekarang berjalan penuh di browser: host menjadi
-> otoritatif dan menghubungi teman via WebRTC (PeerJS untuk signaling) pada
-> jaringan WiFi yang sama. Aplikasi hasil build statis dan dapat di-deploy
-> ke GitHub Pages. Lihat `README.md` untuk cara pakai/deploy.
+> dihapus, lalu fitur multiplayer juga dihapus. Game sekarang murni
+> singleplayer melawan bot dan sepenuhnya statis, sehingga bisa di-hosting di
+> GitHub Pages. Lihat `README.md` untuk cara pakai/deploy.
 
 > Sumber kebenaran: `README.md`. File ini di-update di akhir setiap fase.
 
@@ -189,15 +188,9 @@ npm install
 npm run dev
 ```
 
-Buka `http://localhost:5173` di browser. Menu awal: **Main Sendiri** atau **Multiplayer**.
+Buka `http://localhost:5173` di browser. Menu awal: **Main Sendiri**.
 
 Kontrol: `W/S` gas/rem · `A/D` belok · `Shift` drift · `Space` item · `1–4` jawab quiz · `M` mute · tombol sentuh tampil di perangkat mobile.
-
-Multiplayer:
-1. Buka dua tab/browser.
-2. Tab 1: Multiplayer → isi nama → Buat Room Baru → salin kode room.
-3. Tab 2: Multiplayer → isi nama + kode → Gabung → tekan Siap.
-4. Host menekan Mulai Balapan; slot kosong otomatis diisi bot.
 
 Tes yang bisa dilakukan:
 1. Menu → pilih kendaraan (preview 3D berputar, kartu stat) → countdown → balapan lawan 7 bot.
@@ -205,7 +198,6 @@ Tes yang bisa dilakukan:
 3. Lewati Quiz Box → kendaraan berhenti (rem otomatis) & semi-transparan; jawab benar → item, salah → stun 5 detik.
 4. `Space` memakai item: Boost mempercepat + FOV melebar; Rocket mengejar lawan di depan.
 5. Finis 3 lap → layar hasil dengan klasemen.
-6. Multiplayer 2+ pemain: room code, ready, host start, snapshot sinkron, pemain disconnect digantikan bot.
 
 ## Masalah Diketahui
 
